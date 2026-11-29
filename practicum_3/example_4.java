@@ -45,12 +45,5 @@ public class example_4 {
 
      // Метод красиво печатает матрицу на экран.
 
-    public static void printMatrix(int[][] matrix) {
-        for (int i = 0; i < matrix.length; i++) {
-            for (int j = 0; j < matrix[i].length; j++) {
-                System.out.print(matrix[i][j] + "\t"); // \t - табуляция для ровных столбцов
-            }
-            System.out.println(); // Переход на новую строку после каждого ряда
-        }
-    }
+    
 }
